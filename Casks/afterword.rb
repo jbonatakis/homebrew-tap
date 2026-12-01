@@ -1,6 +1,6 @@
 cask "afterword" do
-  version "0.18.0"
-  sha256 "c5e2793471e2e4b37c613bcc7ecde98700f8033e1f13d96caf910b5a67e56710"
+  version "0.19.0"
+  sha256 "eeb551f082a4e5f7e477b34cc57fdba29fd9394be8a2780fcb2c4ae2d693c878"
 
   url "https://github.com/jbonatakis/homebrew-tap/releases/download/afterword-v#{version}/Afterword-v#{version}-macOS-arm64.zip"
   name "Afterword"
